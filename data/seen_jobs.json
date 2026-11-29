@@ -1,14 +1,5 @@
 {
   "seen": {
-    "80690539d1db4e03": "2026-10-30T08:54:46.550706",
-    "abb073c4a6deab48": "2026-10-30T08:54:46.550706",
-    "dfb2af7a169f11eb": "2026-10-30T08:54:46.550706",
-    "780014c940f4afff": "2026-10-30T08:54:46.550706",
-    "888abb326309910a": "2026-10-30T08:54:46.550706",
-    "9f963d7fc42daa28": "2026-10-30T08:54:46.550706",
-    "7d564e4cfe4ff772": "2026-10-30T08:54:46.550706",
-    "406b681a685e5c37": "2026-10-30T08:54:46.550706",
-    "a21c4e372b6e15df": "2026-10-30T08:54:46.550706",
     "48f0ec55366e7aee": "2026-10-31T08:43:09.437939",
     "2e4374e89b1c8aff": "2026-10-31T08:43:09.437939",
     "2af05831c7b52580": "2026-10-31T08:43:09.437939",
@@ -182,10 +173,10 @@
     "919a412f52f04f02": "2026-11-28T10:47:06.035811",
     "96d106ef62d3458d": "2026-11-28T10:47:06.035811"
   },
-  "updated": "2026-11-28T10:47:06.035811",
+  "updated": "2026-11-29T10:51:57.641569",
   "last_source_counts": {
-    "LinkedIn": 22,
-    "Internshala": 5,
+    "LinkedIn": 13,
+    "Internshala": 4,
     "Naukri API": 0,
     "Indeed RSS": 0,
     "TimesJobs RSS": 0,
@@ -198,13 +189,13 @@
     "Wellfound": 0
   },
   "last_filter_stats": {
-    "total_scraped": 27,
-    "seen_30d_removed": 21,
+    "total_scraped": 17,
+    "seen_30d_removed": 16,
     "easy_apply_removed": 0,
     "experienced_removed": 0,
     "old_removed": 1,
     "same_company_removed": 0,
     "inactive_removed": 0,
-    "final_sent": 5
+    "final_sent": 0
   }
 }
