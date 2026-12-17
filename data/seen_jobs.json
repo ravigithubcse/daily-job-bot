@@ -148,12 +148,19 @@
     "459240974cdefa75": "2026-12-16T13:42:40.423833",
     "198ec08d7a80aaea": "2026-12-16T13:42:40.423833",
     "9c1e2f0ffa9ab804": "2026-12-16T13:42:40.423833",
-    "d12d91f720a2fa10": "2026-12-16T13:42:40.423833"
+    "d12d91f720a2fa10": "2026-12-16T13:42:40.423833",
+    "984c2c20089378df": "2026-12-17T08:46:30.296401",
+    "207a966926683a0e": "2026-12-17T08:46:30.296401",
+    "6d274c633a5d38a7": "2026-12-17T08:46:30.296401",
+    "10ca1cff7c966a69": "2026-12-17T08:46:30.296401",
+    "0265e0f6e6a8a56c": "2026-12-17T08:46:30.296401",
+    "7153bd43b587f2b6": "2026-12-17T08:46:30.296401",
+    "41c2bf2a28687430": "2026-12-17T08:46:30.296401"
   },
-  "updated": "2026-12-16T13:42:40.423833",
+  "updated": "2026-12-17T08:46:30.296401",
   "last_source_counts": {
-    "LinkedIn": 20,
-    "Internshala": 7,
+    "LinkedIn": 26,
+    "Internshala": 9,
     "Naukri API": 0,
     "Indeed RSS": 0,
     "TimesJobs RSS": 0,
@@ -166,13 +173,13 @@
     "Wellfound": 0
   },
   "last_filter_stats": {
-    "total_scraped": 27,
-    "seen_30d_removed": 19,
+    "total_scraped": 35,
+    "seen_30d_removed": 24,
     "easy_apply_removed": 0,
     "experienced_removed": 0,
-    "old_removed": 0,
+    "old_removed": 4,
     "same_company_removed": 0,
     "inactive_removed": 0,
-    "final_sent": 8
+    "final_sent": 7
   }
 }
