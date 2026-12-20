@@ -1,11 +1,5 @@
 {
   "seen": {
-    "2db73fb27ddaf4a3": "2026-11-19T10:39:58.016789",
-    "f3d839f0b190819c": "2026-11-19T10:39:58.016789",
-    "06a3bf6283f8b189": "2026-11-19T10:39:58.016789",
-    "e81cf4d69c5c5fe9": "2026-11-19T10:39:58.016789",
-    "164d2513d65fd420": "2026-11-19T10:39:58.016789",
-    "560c02edccec12c6": "2026-11-19T10:39:58.016789",
     "75bfb3a6442f3cf9": "2026-11-20T10:20:42.214487",
     "578fcc96df6afd15": "2026-11-20T10:20:42.214487",
     "2a35cc7f17c54620": "2026-11-20T10:20:42.214487",
@@ -160,11 +154,12 @@
     "bdb7423993d14165": "2026-12-19T08:22:33.437129",
     "ba6ef4c571629109": "2026-12-19T08:22:33.437129",
     "1a04502df6aff4d5": "2026-12-19T08:22:33.437129",
-    "4c697735df9849b5": "2026-12-19T08:22:33.437129"
+    "4c697735df9849b5": "2026-12-19T08:22:33.437129",
+    "c812b4a5302798fa": "2026-12-20T08:38:14.362295"
   },
-  "updated": "2026-12-19T08:22:33.437129",
+  "updated": "2026-12-20T08:38:14.362295",
   "last_source_counts": {
-    "LinkedIn": 23,
+    "LinkedIn": 16,
     "Internshala": 9,
     "Naukri API": 0,
     "Indeed RSS": 0,
@@ -178,13 +173,13 @@
     "Wellfound": 0
   },
   "last_filter_stats": {
-    "total_scraped": 32,
-    "seen_30d_removed": 19,
+    "total_scraped": 25,
+    "seen_30d_removed": 23,
     "easy_apply_removed": 0,
     "experienced_removed": 0,
-    "old_removed": 2,
-    "same_company_removed": 2,
-    "inactive_removed": 1,
-    "final_sent": 8
+    "old_removed": 1,
+    "same_company_removed": 0,
+    "inactive_removed": 0,
+    "final_sent": 1
   }
 }
