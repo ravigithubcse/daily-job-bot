@@ -1,9 +1,5 @@
 {
   "seen": {
-    "c5c58e22e3f0691f": "2026-11-25T11:37:07.225465",
-    "9188c0ced2bb6493": "2026-11-25T11:37:07.225465",
-    "a90d7e60ecdb4e88": "2026-11-25T11:37:07.225465",
-    "b5de0024c8651743": "2026-11-25T11:37:07.225465",
     "65379ef13cfdfd2a": "2026-11-26T11:20:13.704009",
     "e61d662a7469857a": "2026-11-26T11:20:13.704009",
     "64a060dc209d0927": "2026-11-26T11:20:13.704009",
@@ -165,11 +161,12 @@
     "3e707cf017106c41": "2026-12-25T09:23:45.199918",
     "a6fc77e4d4766a91": "2026-12-25T09:23:45.199918",
     "8d30f1586a48a2a5": "2026-12-25T09:23:45.199918",
-    "3e6e1d83fabfba69": "2026-12-25T09:23:45.199918"
+    "3e6e1d83fabfba69": "2026-12-25T09:23:45.199918",
+    "881de4a9fdfeea74": "2026-12-26T08:57:45.445824"
   },
-  "updated": "2026-12-25T09:23:45.199918",
+  "updated": "2026-12-26T08:57:45.445824",
   "last_source_counts": {
-    "LinkedIn": 17,
+    "LinkedIn": 16,
     "Internshala": 9,
     "Naukri API": 0,
     "Indeed RSS": 0,
@@ -183,13 +180,13 @@
     "Wellfound": 0
   },
   "last_filter_stats": {
-    "total_scraped": 26,
-    "seen_30d_removed": 19,
+    "total_scraped": 25,
+    "seen_30d_removed": 22,
     "easy_apply_removed": 0,
     "experienced_removed": 0,
-    "old_removed": 1,
+    "old_removed": 2,
     "same_company_removed": 0,
     "inactive_removed": 0,
-    "final_sent": 6
+    "final_sent": 1
   }
 }
